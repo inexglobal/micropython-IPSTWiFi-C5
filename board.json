@@ -1,0 +1,21 @@
+{
+    "deploy": [
+        "../deploy.md"
+    ],
+    "deploy_options": {
+        "flash_offset": "0x2000"
+    },
+    "docs": "",
+    "features": [
+        "BLE",
+        "Display",
+        "RGB LED",
+        "WiFi"
+    ],
+    "images": [],
+    "mcu": "esp32c5",
+    "product": "IPST-WiFi5",
+    "thumbnail": "",
+    "url": "",
+    "vendor": "INEX"
+}
